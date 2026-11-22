@@ -1,0 +1,10 @@
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Stranding records are under a data use agreement and downloads can be large,
+# so keep all data out of git except the sources log.
+data/raw/*
+data/derived/*
+!data/raw/sources.md
