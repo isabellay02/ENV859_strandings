@@ -5,7 +5,8 @@ import sys
 from config import *
 
 PACKAGES = ["pandas", "numpy", "scipy", "statsmodels", "geopandas", "shapely",
-            "pyproj", "pyogrio", "rtree", "matplotlib", "contextily", "folium", "osmnx"]
+            "pyproj", "pyogrio", "matplotlib", "contextily", "pointpats",
+            "folium", "osmnx"]
 
 print(f"python {sys.version.split()[0]}")
 failed = []
