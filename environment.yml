@@ -11,9 +11,9 @@ dependencies:
   - shapely>=2.0
   - pyproj
   - pyogrio
-  - rtree
   - matplotlib
   - contextily
+  - pointpats
   - folium
   - osmnx
   - jupyterlab
