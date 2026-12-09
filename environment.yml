@@ -7,7 +7,7 @@ dependencies:
   - pandas
   - scipy
   - geopandas>=1.0
-  - matplotlib
+  - matplotlib>=3.8
   - contextily
   - jupyterlab
   - ipykernel
