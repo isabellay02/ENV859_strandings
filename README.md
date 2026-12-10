@@ -47,9 +47,9 @@ Mostly. I originally planned to use a distance tool similar to the Near tool in 
 
 **What would I change?**
 
-- For Ripley’s K, I would simulate points along the shoreline. The rectangle I used includes large inland and offshore areas, while most recorded strandings follow the shoreline. That difference likely explains part of the clustering seen in all four groups.
-- For dock distances, I would shuffle HI labels within each state for each species to test whether the observed difference in median distance was larger than expected by chance.
-- I would look for harbor seal haul-out surveys from Washington and Oregon, as well as newer California surveys that overlap with the stranding years.
+- For Ripley’s K, I would use a study area and random model that better reflect coastal stranding locations. The current uniform simulations include inland and offshore areas, which may partly explain the observed departures from randomness.
+- HI records had a higher median haul-out distance, as expected. What surprised me was that most records in both groups were within 5 km of a surveyed site (60% of HI and 66% of non-HI records).
+- For California sea lions, dock-distance patterns varied by state: HI records were farther from docks in California and closer in Oregon and Washington.
 
 **What was unexpected?**
 
